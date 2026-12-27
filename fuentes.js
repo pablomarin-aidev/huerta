@@ -81,9 +81,9 @@ window.FUENTES = [
 ["cu-simios", "cuerpo", "salir", "Dos días a pie al Beso de los Simios", "https://www.parquesnacionales.gov.co", 1440, "es", 1, "El Cedral, La Pastora, El Jordán: unos 14 km y 1.100 m de subida. Alta montaña y sin señal: reserva en Parques y ve con guía si es tu primera vez."],
 ["cu-micos", "cuerpo", "salir", "Cascada de los Micos, en Alcalá", null, 300, "es", 1, "Tres cascadas en un sendero, a una hora de Pereira. Si llueve, el río crece: no te metas."],
 ["cu-dia", "cuerpo", "salir", "Veinticuatro horas sin redes", null, 1440, "es", 1, "Escoge el día y avisa a tu familia. Al final escribe a mano qué extrañaste y qué no."],
-["ma-papel", "mate", "hacer", "Piensa un problema en papel", null, 20, "es", 1, "Escribe lo que sabes, lo que no sabes y el paso más pequeño que sigue. Sin pantalla hasta terminar la hoja."],
+["ma-problema", "mate", "hacer", "Piensa un problema en papel", null, 20, "es", 1, "Escribe lo que sabes, lo que no sabes y el paso más pequeño que sigue. Sin pantalla hasta terminar la hoja."],
 ["id-dweck", "idiomas", "ver", "Carol Dweck: creer que puedes mejorar", "https://www.youtube.com/watch?v=_X0mgOOSpLU", 10, "en", 0, "Charla corta para practicar el oído. El efecto existe, pero en los estudios grandes es pequeño."],
 ["fe-moradas", "fe", "leer", "Las moradas, de Santa Teresa", null, 30, "es", 1, "El alma como un castillo con siete estancias. Compáralo con el camino por etapas del Dhammapada."],
 ["se-gateway", "segu", "leer", "El informe Gateway, en el archivo de la CIA", "https://www.cia.gov/readingroom/document/cia-rdp96-00788r001700210016-5", 40, "en", 0, "Un documento real de 1983 con afirmaciones enormes. Ejercicio de criterio: separa lo que mide de lo que supone."],
-["in-turing", "info", "ver", "The Imitation Game", null, 114, "en", 0, "Alan Turing y la máquina que rompió Enigma. Tiene bastante ficción: después busca qué cambió la película."]
+["in-imitation", "info", "ver", "The Imitation Game", null, 114, "en", 0, "Alan Turing y la máquina que rompió Enigma. Tiene bastante ficción: después busca qué cambió la película."]
 ];
