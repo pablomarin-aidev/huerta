@@ -74,5 +74,16 @@ window.FUENTES = [
 ["id-lectura","idiomas","leer","Lectura extensiva","https://erfoundation.org/wordpress/",15,"en",0,"La idea de leer mucho y fácil. Explica cómo escoger libros de tu nivel."],
 ["id-anki","idiomas","hacer","Anki: repaso espaciado","https://apps.ankiweb.net/",15,"en",0,"Tarjetas que vuelven justo antes de que las olvides. Sirve para cualquier área."],
 ["id-memoria","idiomas","leer","Augmenting Long-term Memory","https://augmentingcognition.com/ltm.html",40,"en",0,"Michael Nielsen cuenta cómo usó tarjetas para entender artículos difíciles, no solo para memorizar."],
-["id-hablar","idiomas","hacer","Habla cinco minutos solo, en voz alta",null,5,"es",1,"Cuenta tu día en el idioma que escojas. Anota las tres palabras que te faltaron."]
+["id-hablar","idiomas","hacer","Habla cinco minutos solo, en voz alta",null,5,"es",1,"Cuenta tu día en el idioma que escojas. Anota las tres palabras que te faltaron."],
+["ti-granja", "tierra", "ver", "The Biggest Little Farm", "https://www.biggestlittlefarmmovie.com", 91, "en", 0, "Una pareja levanta una finca desde un suelo agotado. Mira cómo cada plaga se resuelve sumando vida."],
+["bi-hongos", "bio", "ver", "Fantastic Fungi", "https://fantasticfungi.com", 80, "en", 0, "Los hongos y la red bajo el bosque. Lo que dice de medicina va más lejos que las pruebas: anota qué afirma y qué demuestra."],
+["ti-demain", "tierra", "ver", "Demain (Tomorrow)", null, 118, "en", 0, "Gente que ya cambió su comida, su energía y su escuela. Es francesa, de 2015; búscala con subtítulos."],
+["cu-simios", "cuerpo", "salir", "Dos días a pie al Beso de los Simios", "https://www.parquesnacionales.gov.co", 1440, "es", 1, "El Cedral, La Pastora, El Jordán: unos 14 km y 1.100 m de subida. Alta montaña y sin señal: reserva en Parques y ve con guía si es tu primera vez."],
+["cu-micos", "cuerpo", "salir", "Cascada de los Micos, en Alcalá", null, 300, "es", 1, "Tres cascadas en un sendero, a una hora de Pereira. Si llueve, el río crece: no te metas."],
+["cu-dia", "cuerpo", "salir", "Veinticuatro horas sin redes", null, 1440, "es", 1, "Escoge el día y avisa a tu familia. Al final escribe a mano qué extrañaste y qué no."],
+["ma-papel", "mate", "hacer", "Piensa un problema en papel", null, 20, "es", 1, "Escribe lo que sabes, lo que no sabes y el paso más pequeño que sigue. Sin pantalla hasta terminar la hoja."],
+["id-dweck", "idiomas", "ver", "Carol Dweck: creer que puedes mejorar", "https://www.youtube.com/watch?v=_X0mgOOSpLU", 10, "en", 0, "Charla corta para practicar el oído. El efecto existe, pero en los estudios grandes es pequeño."],
+["fe-moradas", "fe", "leer", "Las moradas, de Santa Teresa", null, 30, "es", 1, "El alma como un castillo con siete estancias. Compáralo con el camino por etapas del Dhammapada."],
+["se-gateway", "segu", "leer", "El informe Gateway, en el archivo de la CIA", "https://www.cia.gov/readingroom/document/cia-rdp96-00788r001700210016-5", 40, "en", 0, "Un documento real de 1983 con afirmaciones enormes. Ejercicio de criterio: separa lo que mide de lo que supone."],
+["in-turing", "info", "ver", "The Imitation Game", null, 114, "en", 0, "Alan Turing y la máquina que rompió Enigma. Tiene bastante ficción: después busca qué cambió la película."]
 ];
