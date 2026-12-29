@@ -85,5 +85,14 @@ window.FUENTES = [
 ["id-dweck", "idiomas", "ver", "Carol Dweck: creer que puedes mejorar", "https://www.youtube.com/watch?v=_X0mgOOSpLU", 10, "en", 0, "Charla corta para practicar el oído. El efecto existe, pero en los estudios grandes es pequeño."],
 ["fe-moradas", "fe", "leer", "Las moradas, de Santa Teresa", null, 30, "es", 1, "El alma como un castillo con siete estancias. Compáralo con el camino por etapas del Dhammapada."],
 ["se-gateway", "segu", "leer", "El informe Gateway, en el archivo de la CIA", "https://www.cia.gov/readingroom/document/cia-rdp96-00788r001700210016-5", 40, "en", 0, "Un documento real de 1983 con afirmaciones enormes. Ejercicio de criterio: separa lo que mide de lo que supone."],
-["in-imitation", "info", "ver", "The Imitation Game", null, 114, "en", 0, "Alan Turing y la máquina que rompió Enigma. Tiene bastante ficción: después busca qué cambió la película."]
+["in-imitation", "info", "ver", "The Imitation Game", null, 114, "en", 0, "Alan Turing y la máquina que rompió Enigma. Tiene bastante ficción: después busca qué cambió la película."],
+["ia-reglas", "ia", "leer", "Las reglas nuevas del contexto", "https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/", 7, "en", 0, "El original de Anthropic, de julio de 2026: por qué quitaron más del 80% de sus instrucciones."],
+["ia-repensar", "ia", "leer", "Repensar las buenas prácticas de Claude Code", "https://claude.dev/blog/rethinking-claude-code-best-practices/", 38, "en", 0, "De diciembre de 2026, el más práctico. Trae pedidos listos para copiar."],
+["ia-arnes", "ia", "leer", "Quitarle estorbos a un agente", "https://claude.dev/blog/unhobbling-agent-harnesses/", 8, "en", 0, "Con números: qué ayudas viejas ya solo suben el costo."],
+["ia-neon", "ia", "leer", "Lo mismo, visto desde Google", "https://www.philschmid.de/gemini-4-neon-context-engineering", 10, "en", 0, "Philipp Schmid cuenta qué borró al pasar a Gemini 4 Neon. Sirve para no creerle a una sola empresa."],
+["ia-academia", "ia", "hacer", "Cursos gratis de Anthropic", "https://anthropic.skilljar.com/", 45, "en", 0, "Claude Code, subagentes, skills y MCP. Pide una cuenta gratis."],
+["ia-arneshacer", "ia", "hacer", "Construye un agente de código desde cero", "https://github.com/itsdecodingai/building-a-coding-agent-from-scratch-course", 60, "en", 0, "Ocho lecciones gratis en Python. Va después de tu agente mínimo."],
+["ia-simon", "ia", "leer", "El blog de Simon Willison", "https://simonwillison.net/", 10, "en", 0, "Un independiente que prueba casi todo lo que sale y muestra cómo. Si solo sigues uno, que sea este."],
+["ia-evals", "ia", "leer", "Hamel Husain: cómo medir si tu IA sirve", "https://hamel.dev/", 25, "en", 0, "Publica poco y muy práctico. La parte que casi nadie enseña."],
+["ia-reactiva", "ia", "leer", "Web Reactiva: ingeniería agéntica", "https://www.webreactiva.com/ia/ingenieria-agentica", 20, "es", 0, "En español, con guías para dirigir agentes en proyectos reales."]
 ];
