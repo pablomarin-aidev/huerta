@@ -94,5 +94,18 @@ window.FUENTES = [
 ["ia-arneshacer", "ia", "hacer", "Construye un agente de código desde cero", "https://github.com/itsdecodingai/building-a-coding-agent-from-scratch-course", 60, "en", 0, "Ocho lecciones gratis en Python. Va después de tu agente mínimo."],
 ["ia-simon", "ia", "leer", "El blog de Simon Willison", "https://simonwillison.net/", 10, "en", 0, "Un independiente que prueba casi todo lo que sale y muestra cómo. Si solo sigues uno, que sea este."],
 ["ia-evals", "ia", "leer", "Hamel Husain: cómo medir si tu IA sirve", "https://hamel.dev/", 25, "en", 0, "Publica poco y muy práctico. La parte que casi nadie enseña."],
-["ia-reactiva", "ia", "leer", "Web Reactiva: ingeniería agéntica", "https://www.webreactiva.com/ia/ingenieria-agentica", 20, "es", 0, "En español, con guías para dirigir agentes en proyectos reales."]
+["ia-reactiva", "ia", "leer", "Web Reactiva: ingeniería agéntica", "https://www.webreactiva.com/ia/ingenieria-agentica", 20, "es", 0, "En español, con guías para dirigir agentes en proyectos reales."],
+["ia-osi", "ia", "leer", "Qué cuenta como IA de código abierto", "https://opensource.org/ai/open-source-ai-definition", 10, "en", 0, "La definición oficial. Te enseña a notar cuándo una empresa dice «abierto» y no lo es."],
+["ia-balance", "ia", "leer", "El balance de poder en los modelos abiertos", "https://www.interconnects.ai/p/the-current-balance-of-power-in-open", 15, "en", 0, "Nathan Lambert, que ayudó a construir Olmo. El que mejor le sigue la pista a lo abierto."],
+["ia-olmo", "ia", "leer", "Olmo: un modelo con todo a la vista", "https://allenai.org/olmo", 20, "en", 0, "Pesos, código y datos publicados. Para ver un modelo por dentro, sin secretos."],
+["ia-hfllm", "ia", "hacer", "Curso de modelos de lenguaje de Hugging Face", "https://huggingface.co/learn/llm-course/es/chapter1/1", 45, "es", 0, "En español, gratis y con herramientas abiertas de principio a fin."],
+["ia-smol", "ia", "hacer", "Entrena un modelo pequeño a tu gusto", "https://huggingface.co/learn/smol-course/unit0/1", 45, "en", 0, "Aprendes a ajustar un modelo en vez de solo pedirle cosas."],
+["ia-raschka", "ia", "hacer", "Construye un modelo desde cero, paso a paso", "https://github.com/rasbt/LLMs-from-scratch", 60, "en", 0, "El código del libro de Sebastian Raschka, gratis. Se puede seguir en un portátil."],
+["ia-nanochat", "ia", "leer", "nanochat: tu propio ChatGPT completo", "https://github.com/karpathy/nanochat", 40, "en", 0, "Andrej Karpathy junta en un solo proyecto todo lo que hay entre los datos y el chat."],
+["ia-mlx", "ia", "hacer", "Ajusta un modelo en tu Mac con MLX", "https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/LORA.md", 50, "en", 0, "La herramienta abierta de Apple para sus chips. Con 16 GB, usa modelos pequeños."],
+["ia-unsloth", "ia", "leer", "Guía de Unsloth para ajustar modelos", "https://unsloth.ai/docs/get-started/fine-tuning-llms-guide", 25, "en", 0, "Cuándo vale la pena ajustar un modelo y cuándo no."],
+["ia-pi", "ia", "hacer", "Pi: un agente abierto y pequeño", "https://github.com/earendil-works/pi", 40, "en", 0, "Se le puede leer el código entero y conectar a cualquier modelo, también a uno local."],
+["ia-opencode", "ia", "hacer", "OpenCode: agente de código abierto", "https://github.com/anomalyco/opencode", 30, "en", 0, "Para programar con agentes sin depender de una sola empresa."],
+["ia-somos", "ia", "leer", "SomosNLP: IA abierta en español", "https://somosnlp.org/", 15, "es", 0, "Comunidad hispana que crea datos y modelos abiertos. Tienen Discord y hackatones."],
+["ia-propio", "ia", "hacer", "Programas para montar en tu propio servidor", "https://github.com/awesome-selfhosted/awesome-selfhosted", 30, "en", 0, "Lista enorme de reemplazos abiertos: fotos, archivos, notas, música y más."]
 ];
